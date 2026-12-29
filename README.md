@@ -504,6 +504,8 @@ This comprehensive list showcases the latest and greatest AI-powered development
 
 **[Rubberduck](https://github.com/rubberduck-ai/rubberduck-vscode)** - An open-source chat assistant for the Visual Studio Code sidebar.
 
+**[ShieldSafe](https://github.com/young3325/ShieldSafe) - Open-source Agent Skill and CLI for pre-deployment security checks of AI-built web apps, including secrets, dependencies, cloud configuration, and agent permissions.
+
 **[Safurai](https://www.safurai.com/)** - An AI coding assistant.
 
 **[SeaGOAT](https://kantord.github.io/SeaGOAT/latest/)** - A local semantic codebase search tool that uses vector embeddings for context-aware code search.
